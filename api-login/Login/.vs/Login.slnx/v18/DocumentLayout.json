@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\WEB\\Login\\api-login\\Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|c:\\web\\login\\api-login\\login\\login.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|solutionrelative:login.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|c:\\web\\login\\api-login\\login\\login.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|solutionrelative:login.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|c:\\web\\login\\api-login\\login\\login.api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|solutionrelative:login.api\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|c:\\web\\login\\api-login\\login\\login.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|solutionrelative:login.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|c:\\web\\login\\api-login\\login\\login.api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|solutionrelative:login.api\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|c:\\web\\login\\api-login\\login\\login.api\\login.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|solutionrelative:login.api\\login.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|c:\\web\\login\\api-login\\login\\login.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92CB476D-C6FB-DAEC-708E-A033FA658218}|Login.Api\\Login.Api.csproj|solutionrelative:login.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Login.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Login.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwDsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T02:43:18.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Login.Api\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Login.Api\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwEIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T02:20:19.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Login.Api\\Program.cs",
+              "ToolTip": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Program.cs",
+              "RelativeToolTip": "Login.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T02:07:16.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Login.Api\\appsettings.json",
+              "ToolTip": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\appsettings.json",
+              "RelativeToolTip": "Login.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-20T02:06:47.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Login.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Login.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T02:06:19.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Login.Api\\Models\\Usuario.cs",
+              "ToolTip": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Models\\Usuario.cs",
+              "RelativeToolTip": "Login.Api\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T02:05:35.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.Api",
+              "DocumentMoniker": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Login.Api.csproj",
+              "RelativeDocumentMoniker": "Login.Api\\Login.Api.csproj",
+              "ToolTip": "C:\\WEB\\Login\\api-login\\Login\\Login.Api\\Login.Api.csproj",
+              "RelativeToolTip": "Login.Api\\Login.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-20T02:05:02.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
